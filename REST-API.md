@@ -26,7 +26,7 @@ ARGUMENTS:
 
 `hostId` is id received from `/host/register`
 
-`messages` array of [https://github.com/Slimonitor/server/wiki/Message](Messages) containing host's and services' updates
+`messages` array of [Messages](https://github.com/Slimonitor/server/wiki/Message) containing host's and services' updates
 
 RESPONSE:
 
