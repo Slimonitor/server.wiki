@@ -18,15 +18,15 @@ RESPONSE:
 
 ## `POST: /host/data`
 
-DESCRIPTION: Send host data
+DESCRIPTION: Sends host messages
 
 ARGUMENTS:
 
-`{type: string, timestamp: integer, data: array}`
+`{hostId: string, messages: array of Message}`
 
-`type` is one of: `[hostHeath]`
+`hostId` is id received from `/host/register`
 
-`data` contains array of various message objects
+`messages` array of [https://github.com/Slimonitor/server/wiki/Message](Messages) containing host's and services' updates
 
 RESPONSE:
 
